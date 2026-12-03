@@ -10,6 +10,7 @@ import ZoneIntelligence from "@/components/ZoneIntelligence";
 import SectionDivider from "@/components/SectionDivider";
 import ConversionForm from "@/components/ConversionForm";
 import Testimonials from "@/components/Testimonials";
+import Team from "@/components/Team";
 import Reveal from "@/components/Reveal";
 import { YEARS_OF_EXPERIENCE, TRUST_BAR } from "@/lib/content";
 
@@ -87,6 +88,8 @@ export default async function HomePage() {
           </div>
         </Reveal>
       </section>
+
+      <Team />
 
       <Testimonials />
 
