@@ -1251,7 +1251,7 @@
     "images": ["/images/properties/depto-herrera-1.jpg", "/images/properties/depto-herrera-2.jpg", "/images/properties/depto-herrera-3.jpg"],
     "coordinates": { "lat": -25.3003666, "lng": -57.5602869 },
     "featured": false,
-    "status": "nueva",
+    "status": "vendida",
     "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Renta" }
   },
   {
