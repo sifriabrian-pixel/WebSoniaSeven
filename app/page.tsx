@@ -87,6 +87,48 @@ export default async function HomePage() {
             </Link>
           </div>
         </Reveal>
+
+        <Reveal className="mx-auto mt-20 grid max-w-6xl items-center gap-12 border-t border-cream/10 pt-20 md:grid-cols-2">
+          <div className="relative aspect-[4/5] w-full overflow-hidden md:order-2">
+            <Image
+              src="/images/diego-rojas.jpg"
+              alt="Diego Rojas, Director de Seven Real Estate"
+              fill
+              className="object-cover object-top transition-transform duration-700 hover:scale-105"
+            />
+          </div>
+          <div className="md:order-1">
+            <h2 className="font-heading text-3xl">
+              Formación financiera, visión de inversión
+            </h2>
+            <SectionDivider center={false} dark />
+            <p className="mt-4 text-cream/80">
+              <strong className="text-cream">Diego Rojas</strong>, Director
+              de Seven Real Estate, dirige la inmobiliaria desde hace{" "}
+              {TRUST_BAR.realEstateYears} años. Antes de los bienes raíces
+              trabajó más de 15 años en finanzas y dirección de empresas:
+              gerente administrativo y financiero, controller ejecutivo de
+              grupos industriales, y auditor y consultor de empresas.
+            </p>
+            <p className="mt-4 text-cream/80">
+              Esa experiencia la lleva a cada operación: análisis
+              financiero, negociación y visión de inversión. Lo que más lo
+              motiva es formar personas: desarrolló asesores que hoy son
+              top producers, en un equipo que pone al cliente primero.
+            </p>
+            <p className="mt-6 text-sm text-cream/70">
+              Licenciado en Ciencias Contables y Auditor Contador · Máster
+              en Gestión de Negocios · Diego Rojas, Director de Seven Real
+              Estate · Asunción, Paraguay
+            </p>
+            <Link
+              href="/sobre-mi"
+              className="mt-8 inline-block border border-cream px-6 py-3 text-sm tracking-wide text-cream transition-colors hover:bg-cream hover:text-navy"
+            >
+              CONOCER MÁS
+            </Link>
+          </div>
+        </Reveal>
       </section>
 
       <Team />
