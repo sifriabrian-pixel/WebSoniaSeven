@@ -1,7 +1,7 @@
 const WHATSAPP_NUMBER = "595987290003";
 
-export function buildWhatsAppLink(message: string) {
-  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+export function buildWhatsAppLink(message: string, phone: string = WHATSAPP_NUMBER) {
+  return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 }
 
 export function WhatsAppInline({

@@ -1,8 +1,8 @@
 [
-  { "id": "romina-chaparro", "name": "Romina Chaparro", "photo": null },
+  { "id": "romina-chaparro", "name": "Romina Chaparro", "photo": "/images/team/romina-chaparro.jpg" },
   { "id": "dario-galeano", "name": "Dario Galeano", "photo": "/images/team/dario-galeano.jpg" },
   { "id": "celica-velazquez", "name": "Celica Velázquez", "photo": "/images/team/celica-velazquez.jpg" },
-  { "id": "mauricio-pereira", "name": "Mauricio Pereira", "photo": null },
+  { "id": "mauricio-pereira", "name": "Mauricio Pereira", "photo": "/images/team/mauricio-pereira.jpg" },
   { "id": "marcos-paredes", "name": "Marcos Paredes", "photo": "/images/team/marcos-paredes.jpg" },
   { "id": "viviana-pizurno", "name": "Viviana Pizurno", "photo": "/images/team/viviana-pizurno.jpg" }
 ]

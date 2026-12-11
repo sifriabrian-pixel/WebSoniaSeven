@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { motion, type Variants } from "framer-motion";
 import SectionDivider from "@/components/SectionDivider";
+import { buildWhatsAppLink } from "@/components/WhatsAppButton";
 import team from "@/data/team.json";
 
 const container: Variants = {
@@ -25,7 +26,7 @@ export default function Team() {
   return (
     <section className="bg-white px-6 py-24">
       <motion.div
-        className="mx-auto max-w-5xl text-center"
+        className="mx-auto max-w-6xl text-center"
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.2 }}
@@ -39,26 +40,46 @@ export default function Team() {
         </p>
 
         <motion.div
-          className="mt-12 grid grid-cols-2 gap-8 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6"
+          className="mt-12 grid grid-cols-1 gap-6 text-left sm:grid-cols-2 lg:grid-cols-3"
           variants={container}
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true, amount: 0.2 }}
+          viewport={{ once: true, amount: 0.1 }}
         >
           {team.map((member) => (
-            <motion.div key={member.id} variants={item} className="text-center">
-              <div className="relative mx-auto aspect-square w-full max-w-[160px] overflow-hidden rounded-full">
+            <motion.div
+              key={member.id}
+              variants={item}
+              className="flex flex-col items-center border border-navy/10 bg-cream/40 p-6 text-center"
+            >
+              <div className="relative aspect-square w-full max-w-[120px] overflow-hidden rounded-full">
                 <Image
                   src={member.photo}
                   alt={member.name}
                   fill
-                  sizes="160px"
+                  sizes="120px"
                   className="object-cover"
                 />
               </div>
-              <p className="mt-3 text-sm font-medium text-navy">
+              <p className="mt-4 font-heading text-base text-navy">
                 {member.name}
               </p>
+              {member.bio && (
+                <p className="mt-2 text-sm leading-relaxed text-text/70">
+                  {member.bio}
+                </p>
+              )}
+              <a
+                href={buildWhatsAppLink(
+                  `Hola ${member.name.split(" ")[0]}, me gustaría más información sobre sus propiedades.`,
+                  member.whatsapp
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-5 inline-block border border-navy px-5 py-2 text-xs tracking-wide text-navy transition-colors hover:bg-navy hover:text-cream"
+              >
+                CONTACTAR POR WHATSAPP
+              </a>
             </motion.div>
           ))}
         </motion.div>

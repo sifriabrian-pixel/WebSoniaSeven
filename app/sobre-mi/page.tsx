@@ -142,6 +142,41 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section className="mx-auto mt-20 grid max-w-6xl items-center gap-12 px-6 md:grid-cols-2">
+        <div className="relative aspect-[4/5] w-full overflow-hidden">
+          <Image
+            src="/images/maira-lovera.jpg"
+            alt="Maira Lovera, Broker Manager de Seven Real Estate"
+            fill
+            className="object-cover object-top"
+          />
+        </div>
+        <div>
+          <span className="text-xs tracking-[0.4em] text-gold">
+            BROKER MANAGER
+          </span>
+          <h2 className="mt-2 font-serif text-3xl text-navy">Maira Lovera</h2>
+          <p className="mt-1 text-sm text-text/60">
+            Broker Manager de Seven Real Estate
+          </p>
+          <SectionDivider center={false} />
+          <p className="mt-4 leading-relaxed text-text/80">
+            Hace más de 6 años se dedica al rubro inmobiliario. Antes de
+            llegar a la gestión hizo el camino completo como asesora
+            inmobiliaria: captación, negociación y cierre de operaciones.
+            Esa experiencia en campo la lleva al día a día del equipo:
+            conoce cada etapa del proceso y guía a los asesores con
+            criterio práctico.
+          </p>
+          <p className="mt-4 leading-relaxed text-text/80">
+            Como Broker Manager, su foco es ayudar, acompañar y crecer
+            junto a cada asesor, desde su primer día hasta que consolida su
+            carrera. Los acompaña en captaciones y visitas, con
+            capacitación constante y foco en el cliente.
+          </p>
+        </div>
+      </section>
+
       <section className="mx-auto mt-20 max-w-6xl px-6">
         <h2 className="font-heading text-2xl text-navy">Trayectoria</h2>
         <SectionDivider center={false} />
@@ -170,10 +205,10 @@ export default function AboutPage() {
           </div>
           <div className="bg-white p-6">
             <p className="font-serif text-2xl text-gold">
-              Sonia García &amp; Diego Rojas
+              Sonia García, Diego Rojas &amp; Maira Lovera
             </p>
             <p className="mt-1 text-sm text-text/70">
-              Codirectores de Seven Real Estate
+              Dirección y gestión de Seven Real Estate
             </p>
           </div>
           <div className="bg-white p-6">

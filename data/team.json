@@ -1,8 +1,106 @@
 [
-  { "id": "karina-gimenez", "name": "Karina Giménez", "photo": "/images/team/karina-gimenez.jpg" },
-  { "id": "celica-velazquez", "name": "Celica Velázquez", "photo": "/images/team/celica-velazquez.jpg" },
-  { "id": "viviana-pizurno", "name": "Viviana Pizurno", "photo": "/images/team/viviana-pizurno.jpg" },
-  { "id": "marcos-paredes", "name": "Marcos Paredes", "photo": "/images/team/marcos-paredes.jpg" },
-  { "id": "dario-galeano", "name": "Dario Galeano", "photo": "/images/team/dario-galeano.jpg" },
-  { "id": "carolina-castineira", "name": "Carolina Castiñeira", "photo": "/images/team/carolina-castineira.jpg" }
+  {
+    "id": "karina-gimenez",
+    "name": "Karina Giménez",
+    "photo": "/images/team/karina-gimenez.jpg",
+    "whatsapp": "595976238236",
+    "bio": "La Lic. Karina Giménez es una asesora de Seven Real Estate profesional y comprometida, dedicada a brindar orientación clara y confiable en cada operación inmobiliaria. Con trato cálido y atención al detalle, acompaña a sus clientes para encontrar las mejores oportunidades acordes a sus objetivos."
+  },
+  {
+    "id": "celica-velazquez",
+    "name": "Celica Velázquez",
+    "photo": "/images/team/celica-velazquez.jpg",
+    "whatsapp": "595991417565",
+    "bio": "Comunicadora y Periodista, con experiencia en ONGs, comunicación institucional y gestión de comunidades digitales. Hace dos años inició su camino en el sector inmobiliario, donde combina su formación en comunicación con su pasión por conectar personas y oportunidades."
+  },
+  {
+    "id": "viviana-pizurno",
+    "name": "Viviana Pizurno",
+    "photo": "/images/team/viviana-pizurno.jpg",
+    "whatsapp": "595981196594",
+    "bio": "Con más de 16 años de experiencia en el área comercial y atención al cliente, brinda asesoramiento integral en el mercado inmobiliario. Como esposa y madre de tres hijos, comprende el verdadero valor de encontrar el lugar adecuado para cada etapa de la vida."
+  },
+  {
+    "id": "marcos-paredes",
+    "name": "Marcos Paredes",
+    "photo": "/images/team/marcos-paredes.jpg",
+    "whatsapp": "595961308045",
+    "bio": "Se suma a Seven Real Estate después de 14 años como funcionario judicial. Asesora en compra, venta, alquiler e inversión de propiedades en Asunción y Gran Asunción. Su formación como abogado le permite acompañar cada operación con una mirada más completa."
+  },
+  {
+    "id": "dario-galeano",
+    "name": "Dario Galeano",
+    "photo": "/images/team/dario-galeano.jpg",
+    "whatsapp": "595992283858"
+  },
+  {
+    "id": "carolina-castineira",
+    "name": "Carolina Castiñeira",
+    "photo": "/images/team/carolina-castineira.jpg",
+    "whatsapp": "595971115748",
+    "bio": "Asesora inmobiliaria con más de 6 años de experiencia, comprometida con la transparencia, la confianza y la atención personalizada. Su propósito es conectar a cada cliente con las mejores oportunidades para comprar, vender o invertir."
+  },
+  {
+    "id": "romina-chaparro",
+    "name": "Romina Chaparro",
+    "photo": "/images/team/romina-chaparro.jpg",
+    "whatsapp": "595972688062",
+    "bio": "Asesora inmobiliaria con 6 años de experiencia en el mercado de Paraguay. Su propósito es acompañar a las familias en uno de los pasos más importantes de sus vidas: cumplir el sueño de adquirir su primera vivienda, con cercanía, respaldo y seguridad."
+  },
+  {
+    "id": "mauricio-pereira",
+    "name": "Mauricio Pereira",
+    "photo": "/images/team/mauricio-pereira.jpg",
+    "whatsapp": "595961509359"
+  },
+  {
+    "id": "gladys-garcia",
+    "name": "Gladys García",
+    "photo": "/images/team/gladys-garcia.jpg",
+    "whatsapp": "595971161067"
+  },
+  {
+    "id": "adib-salomon",
+    "name": "Adib Salomón",
+    "photo": "/images/team/adib-salomon.jpg",
+    "whatsapp": "595987231277"
+  },
+  {
+    "id": "gilberto-veron",
+    "name": "Gilberto Verón",
+    "photo": "/images/team/gilberto-veron.jpg",
+    "whatsapp": "595981592071"
+  },
+  {
+    "id": "nolberto-alema",
+    "name": "Nolberto Alemán",
+    "photo": "/images/team/nolberto-alema.jpg",
+    "whatsapp": "595983363228"
+  },
+  {
+    "id": "fatima-gonzalez",
+    "name": "Fátima González",
+    "photo": "/images/team/fatima-gonzalez.jpg",
+    "whatsapp": "595981596065"
+  },
+  {
+    "id": "antonio-ricciardi",
+    "name": "Antonio Ricciardi",
+    "photo": "/images/team/antonio-ricciardi.jpg",
+    "whatsapp": "595991747529"
+  },
+  {
+    "id": "antonella-arambulo",
+    "name": "Antonella Arámbulo",
+    "photo": "/images/team/antonella-arambulo.jpg",
+    "whatsapp": "595974502513",
+    "bio": "Abogada, oficial de justicia y asesora inmobiliaria. Acompaña a cada cliente con un enfoque claro y transparente para comprar, vender, alquilar o invertir con seguridad. Su experiencia legal le permite revisar cada operación con detalle y brindar respaldo en todo el proceso."
+  },
+  {
+    "id": "belen-rivas",
+    "name": "Belén Rivas",
+    "photo": "/images/team/belen-rivas.jpg",
+    "whatsapp": "595987290003",
+    "bio": "Cree firmemente que cada propiedad representa mucho más que una dirección: representa sueños, proyectos, oportunidades y nuevos comienzos. Su misión es acompañarte, escucharte y brindarte el asesoramiento que necesitás para tomar la mejor decisión, ya sea comprar, vender o alquilar."
+  }
 ]

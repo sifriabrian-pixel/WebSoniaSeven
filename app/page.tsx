@@ -29,10 +29,10 @@ export default async function HomePage() {
 
       <ZoneIntelligence zones={zones} />
 
-      {/* Nuestros Directores */}
+      {/* Dirección y Gestión */}
       <section className="bg-navy px-6 py-24 text-cream">
         <Reveal className="mx-auto max-w-4xl text-center">
-          <h2 className="font-heading text-3xl">Nuestros Directores</h2>
+          <h2 className="font-heading text-3xl">Dirección y Gestión</h2>
           <SectionDivider dark />
           <p className="mx-auto mt-4 max-w-xl text-cream/80">
             Una mirada financiera antes que inmobiliaria: Seven Real Estate
@@ -42,7 +42,7 @@ export default async function HomePage() {
             gestionadas en Asunción, Gran Asunción y Ciudad del Este.
           </p>
 
-          <div className="mx-auto mt-12 grid max-w-2xl grid-cols-2 gap-6 sm:gap-10">
+          <div className="mx-auto mt-12 grid max-w-3xl grid-cols-2 gap-6 sm:grid-cols-3 sm:gap-10">
             <div>
               <div className="relative mx-auto aspect-[3/4] w-full max-w-[220px] overflow-hidden">
                 <Image
@@ -76,6 +76,22 @@ export default async function HomePage() {
               <p className="mt-1 text-sm text-cream/70">
                 Contador Auditor con más de 15 años en finanzas y dirección
                 de empresas antes de llegar a los bienes raíces.
+              </p>
+            </div>
+            <div className="col-span-2 sm:col-span-1">
+              <div className="relative mx-auto aspect-[3/4] w-full max-w-[220px] overflow-hidden">
+                <Image
+                  src="/images/maira-lovera.jpg"
+                  alt="Maira Lovera, Broker Manager de Seven Real Estate"
+                  fill
+                  sizes="220px"
+                  className="object-cover object-top"
+                />
+              </div>
+              <p className="mt-4 font-heading text-lg">Maira Lovera</p>
+              <p className="mt-1 text-sm text-cream/70">
+                Broker Manager, con más de 6 años en el rubro inmobiliario
+                acompañando y formando a cada asesor del equipo.
               </p>
             </div>
           </div>
