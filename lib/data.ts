@@ -61,14 +61,22 @@ export async function getFilteredProperties(
       (p) => p.location.neighborhood === filters.neighborhood
     );
   }
+  // El slider de precio está en USD: no filtra propiedades en Gs, cuyos
+  // montos (en guaraníes) no son comparables contra ese rango.
   if (filters.minPrice !== undefined) {
     result = result.filter(
-      (p) => p.price === null || p.price >= filters.minPrice!
+      (p) =>
+        p.price === null ||
+        p.currency !== "USD" ||
+        p.price >= filters.minPrice!
     );
   }
   if (filters.maxPrice !== undefined) {
     result = result.filter(
-      (p) => p.price === null || p.price <= filters.maxPrice!
+      (p) =>
+        p.price === null ||
+        p.currency !== "USD" ||
+        p.price <= filters.maxPrice!
     );
   }
   if (filters.minBedrooms !== undefined) {
