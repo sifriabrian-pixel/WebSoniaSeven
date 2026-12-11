@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import {
   getAllProperties,
+  getAgentById,
   getPropertyBySlug,
   getSimilarProperties,
   formatPrice,
@@ -69,7 +71,12 @@ export default async function PropertyDetailPage({ params }: PageProps) {
 
   const similar = await getSimilarProperties(property);
   const isSold = property.status === "vendida";
-  const whatsappMessage = `Hola Sonia, me interesa la propiedad "${property.title}" (ref. ${property.id}). ¿Podemos coordinar una visita?`;
+  const agent = property.agentId
+    ? await getAgentById(property.agentId)
+    : undefined;
+  const whatsappMessage = agent
+    ? `Hola, me interesa la propiedad "${property.title}" (ref. ${property.id}) de ${agent.name}. ¿Podemos coordinar una visita?`
+    : `Hola Sonia, me interesa la propiedad "${property.title}" (ref. ${property.id}). ¿Podemos coordinar una visita?`;
 
   return (
     <main className="pb-24 pt-24">
@@ -187,6 +194,35 @@ export default async function PropertyDetailPage({ params }: PageProps) {
           {/* Sidebar de contacto */}
           <aside>
             <div className="sticky top-28 bg-navy p-6 text-cream">
+              {agent && (
+                <div className="mb-6 flex items-center gap-3 border-b border-cream/20 pb-6">
+                  {agent.photo ? (
+                    <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full">
+                      <Image
+                        src={agent.photo}
+                        alt={agent.name}
+                        fill
+                        sizes="56px"
+                        className="object-cover object-top"
+                      />
+                    </div>
+                  ) : (
+                    <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-cream/10 text-sm text-cream/70">
+                      {agent.name
+                        .split(" ")
+                        .map((n) => n[0])
+                        .slice(0, 2)
+                        .join("")}
+                    </div>
+                  )}
+                  <div>
+                    <p className="text-xs tracking-wide text-cream/50">
+                      ASESOR/A A CARGO
+                    </p>
+                    <p className="font-serif text-base">{agent.name}</p>
+                  </div>
+                </div>
+              )}
               <p className="font-serif text-lg">
                 {isSold
                   ? "Esta propiedad ya fue vendida"
@@ -195,7 +231,9 @@ export default async function PropertyDetailPage({ params }: PageProps) {
               <p className="mt-2 text-sm text-cream/70">
                 {isSold
                   ? "Consultá a Sonia por propiedades similares disponibles."
-                  : "Coordiná una visita directamente con Sonia por WhatsApp."}
+                  : agent
+                    ? `Coordiná una visita directamente con ${agent.name} por WhatsApp.`
+                    : "Coordiná una visita directamente con Sonia por WhatsApp."}
               </p>
               <WhatsAppInline
                 message={

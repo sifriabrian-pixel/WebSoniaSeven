@@ -1,5 +1,6 @@
 import propertiesData from "@/data/properties.json";
-import type { Property, PropertyFilters, SortOption } from "@/lib/types";
+import agentsData from "@/data/agents.json";
+import type { Agent, Property, PropertyFilters, SortOption } from "@/lib/types";
 import { slugify } from "@/lib/slug";
 
 /**
@@ -9,6 +10,11 @@ import { slugify } from "@/lib/slug";
  */
 
 const properties = propertiesData as Property[];
+const agents = agentsData as Agent[];
+
+export async function getAgentById(agentId: string): Promise<Agent | undefined> {
+  return agents.find((a) => a.id === agentId);
+}
 
 export async function getAllProperties(): Promise<Property[]> {
   return properties;

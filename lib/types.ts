@@ -52,6 +52,15 @@ export interface Property {
   /** true si `price` es un valor "desde" (proyecto con varias tipologías), no el precio de una unidad específica. */
   priceFrom?: boolean;
   investment?: PropertyInvestment;
+  /** Id del asesor que captó la propiedad (ver data/agents.json). `undefined` = sin asesor asignado (ej. desarrollos de constructoras). */
+  agentId?: string;
+}
+
+export interface Agent {
+  id: string;
+  name: string;
+  /** `null` = todavía no se cargó la foto en Drive. */
+  photo: string | null;
 }
 
 export interface PropertyFilters {

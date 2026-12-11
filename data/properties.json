@@ -1055,6 +1055,7 @@
   },
   {
     "id": "sr-casa-aregua",
+    "agentId": "romina-chaparro",
     "slug": "casa-aregua",
     "title": "Casa en Areguá",
     "operation": "venta",
@@ -1113,6 +1114,7 @@
   },
   {
     "id": "sr-casa-mora-kue",
+    "agentId": "dario-galeano",
     "slug": "casa-mora-kue-luque",
     "title": "Casa en Mora Kué, Luque",
     "operation": "venta",
@@ -1142,6 +1144,7 @@
   },
   {
     "id": "sr-casa-mra-central",
+    "agentId": "dario-galeano",
     "slug": "casa-mra-barrio-central",
     "title": "Casa en Mariano Roque Alonso",
     "operation": "venta",
@@ -1170,6 +1173,7 @@
   },
   {
     "id": "sr-casa-vista-alegre",
+    "agentId": "celica-velazquez",
     "slug": "casa-vista-alegre",
     "title": "Casa en Vista Alegre",
     "operation": "venta",
@@ -1199,6 +1203,7 @@
   },
   {
     "id": "sr-casa-ytororo",
+    "agentId": "mauricio-pereira",
     "slug": "casa-ytororo-country-club",
     "title": "Casa en Ytororó Country Club",
     "operation": "venta",
@@ -1228,6 +1233,7 @@
   },
   {
     "id": "sr-depto-herrera",
+    "agentId": "romina-chaparro",
     "slug": "departamento-herrera-altos",
     "title": "Departamento en Edificio Altos de Herrera",
     "operation": "alquiler",
@@ -1256,6 +1262,7 @@
   },
   {
     "id": "sr-depto-sanlorenzo",
+    "agentId": "romina-chaparro",
     "slug": "departamento-tava-defensores-san-lorenzo",
     "title": "Departamento en Edificio Tava Defensores",
     "operation": "alquiler",
@@ -1285,6 +1292,7 @@
   },
   {
     "id": "sr-depto-recoleta",
+    "agentId": "romina-chaparro",
     "slug": "departamento-quinta-ruotti-recoleta",
     "title": "Departamento en Condominio Quinta Ruotti",
     "operation": "venta",
@@ -1314,6 +1322,7 @@
   },
   {
     "id": "sr-depto-salvador-del-mundo",
+    "agentId": "romina-chaparro",
     "slug": "departamento-salvador-del-mundo",
     "title": "Departamento en Edificio Salvador del Mundo",
     "operation": "alquiler",
@@ -1343,6 +1352,7 @@
   },
   {
     "id": "sr-duplex-fernando-de-la-mora",
+    "agentId": "romina-chaparro",
     "slug": "duplex-fernando-de-la-mora-zona-norte",
     "title": "Dúplex en Fernando de la Mora, Zona Norte",
     "operation": "alquiler",
@@ -1372,6 +1382,7 @@
   },
   {
     "id": "sr-terreno-villa-hayes",
+    "agentId": "mauricio-pereira",
     "slug": "terreno-villa-hayes-remansito",
     "title": "Terreno en Villa Hayes, Remansito",
     "operation": "venta",
@@ -1428,6 +1439,7 @@
   },
   {
     "id": "sr-terreno-luque-mora-cue",
+    "agentId": "marcos-paredes",
     "slug": "terreno-luque-mora-cue",
     "title": "Terreno en Mora Cué, Luque",
     "operation": "venta",
@@ -1455,6 +1467,7 @@
   },
   {
     "id": "sr-terreno-san-antonio",
+    "agentId": "viviana-pizurno",
     "slug": "terreno-san-antonio-480m2",
     "title": "Terreno en San Antonio",
     "operation": "venta",
