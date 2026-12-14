@@ -7,13 +7,15 @@ import PropertyCard from "@/components/PropertyCard";
 import SectionDivider from "@/components/SectionDivider";
 import { useInvestorMode } from "@/components/InvestorModeContext";
 import Reveal from "@/components/Reveal";
-import type { Property, DealType } from "@/lib/types";
+import type { Property } from "@/lib/types";
 
-const DEAL_FILTERS: { label: string; value: DealType | "todas" }[] = [
+type OpFilter = "todas" | "venta" | "alquiler" | "pozo";
+
+const DEAL_FILTERS: { label: string; value: OpFilter }[] = [
   { label: "Todas", value: "todas" },
-  { label: "Renta actual", value: "Renta" },
-  { label: "Plusvalía", value: "Reventa" },
-  { label: "Pozo / Desarrollo", value: "Desarrollo en pozo" },
+  { label: "Venta", value: "venta" },
+  { label: "Alquileres", value: "alquiler" },
+  { label: "En pozo", value: "pozo" },
 ];
 
 export default function FeaturedPropertiesSection({
@@ -22,11 +24,19 @@ export default function FeaturedPropertiesSection({
   properties: Property[];
 }) {
   const { mode } = useInvestorMode();
-  const [dealFilter, setDealFilter] = useState<DealType | "todas">("todas");
+  const [dealFilter, setDealFilter] = useState<OpFilter>("todas");
 
   const visible =
     mode === "invertir" && dealFilter !== "todas"
-      ? properties.filter((p) => p.investment?.dealType === dealFilter)
+      ? properties.filter((p) => {
+          if (dealFilter === "alquiler") return p.operation === "alquiler";
+          if (dealFilter === "pozo")
+            return p.investment?.dealType === "Desarrollo en pozo";
+          return (
+            p.operation === "venta" &&
+            p.investment?.dealType !== "Desarrollo en pozo"
+          );
+        })
       : properties;
 
   return (
