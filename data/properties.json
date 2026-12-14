@@ -367,7 +367,7 @@
     "title": "Avanza Aura",
     "operation": "venta",
     "type": "departamento",
-    "price": null,
+    "price": 62428,
     "currency": "USD",
     "priceFrom": true,
     "location": {
