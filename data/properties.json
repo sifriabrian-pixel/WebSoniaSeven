@@ -738,6 +738,7 @@
   },
   {
     "id": "sr-terreno-fernando-de-la-mora",
+    "agentId": "gladys-garcia",
     "slug": "terreno-fernando-de-la-mora",
     "title": "Terreno en Fernando de la Mora",
     "operation": "venta",
@@ -1055,35 +1056,6 @@
     "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Reventa" }
   },
   {
-    "id": "sr-casa-barrio-jara",
-    "slug": "casa-barrio-jara",
-    "title": "Casa en Barrio Jara",
-    "operation": "venta",
-    "type": "casa",
-    "price": 219200,
-    "currency": "USD",
-    "priceFrom": false,
-    "location": {
-      "city": "Asunción",
-      "neighborhood": "Barrio Jara",
-      "address": "Pitiantuta 924 casi Libertad"
-    },
-    "specs": { "bedrooms": 8, "bathrooms": 6, "totalArea": 320, "coveredArea": 0, "garages": 2, "yearBuilt": 0 },
-    "description": "Casa amplia en zona residencial del Barrio Jara, Asunción, sobre lote regular de 8x40 m (320 m²). Ideal para familia numerosa o para oficina. Planta baja con cochera para 2 vehículos, sala, estar, cocina, comedor, un dormitorio/escritorio con baño, patio y área de servicio completa (dormitorio, baño y lavadero) con quincho en la planta alta. Planta alta con 3 dormitorios y baño compartido en la parte delantera (con galería y balcón amplio), y 2 dormitorios secundarios más un dormitorio en suite en la parte trasera. Propiedad con potencial, a remodelar.",
-    "features": [
-      "8 dormitorios en total, ideal para familia numerosa u oficina",
-      "Cochera para 2 vehículos",
-      "Galería y balcón amplio en planta alta",
-      "Quincho sobre el área de servicio",
-      "A remodelar, con gran potencial"
-    ],
-    "images": ["/images/properties/casa-jara-1.jpg", "/images/properties/casa-jara-2.jpg", "/images/properties/casa-jara-3.jpg", "/images/properties/casa-jara-4.jpg"],
-    "coordinates": { "lat": -25.282631, "lng": -57.604901 },
-    "featured": false,
-    "status": "vendida",
-    "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Reventa" }
-  },
-  {
     "id": "sr-casa-mora-kue",
     "agentId": "dario-galeano",
     "slug": "casa-mora-kue-luque",
@@ -1353,6 +1325,7 @@
   },
   {
     "id": "sr-terreno-itagua",
+    "agentId": "romina-chaparro",
     "slug": "terreno-itagua-987m2",
     "title": "Terreno en esquina en Itauguá",
     "operation": "venta",
