@@ -447,35 +447,6 @@
     "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Desarrollo en pozo" }
   },
   {
-    "id": "sr-filum-recoleta",
-    "slug": "filum-recoleta",
-    "title": "Filum Recoleta",
-    "operation": "venta",
-    "type": "departamento",
-    "price": null,
-    "currency": "USD",
-    "priceFrom": true,
-    "location": {
-      "city": "Asunción",
-      "neighborhood": "Recoleta",
-      "address": "Calle Quesada"
-    },
-    "specs": { "bedrooms": 0, "bathrooms": 0, "totalArea": 0, "coveredArea": 0, "garages": 0, "yearBuilt": 0 },
-    "description": "119 departamentos y 93 cocheras sobre la calle Quesada, Barrio Recoleta, a pasos de Shopping Villa Morra y Shopping Mariscal. Tipologías desde studio (27 m²) hasta 2 dormitorios (77 m²), con coworking, gimnasio, quincho climatizado, piscina, solárium y sauna en la azotea. Desarrolla y construye Building Innovations.",
-    "features": [
-      "119 departamentos, 93 cocheras",
-      "Coworking y sala de TV",
-      "Piscina, solárium y sauna en azotea",
-      "Quincho climatizado y gimnasio",
-      "Barrio Recoleta, a pasos de los shoppings"
-    ],
-    "images": ["/images/properties/filum-1.jpg", "/images/properties/filum-2.jpg"],
-    "coordinates": { "lat": -25.2975, "lng": -57.575 },
-    "featured": false,
-    "status": "nueva",
-    "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Desarrollo en pozo" }
-  },
-  {
     "id": "sr-marena",
     "slug": "marena",
     "title": "Marena",
@@ -1230,35 +1201,6 @@
     "featured": false,
     "status": "nueva",
     "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Reventa" }
-  },
-  {
-    "id": "sr-depto-herrera",
-    "agentId": "romina-chaparro",
-    "slug": "departamento-herrera-altos",
-    "title": "Departamento en Edificio Altos de Herrera",
-    "operation": "alquiler",
-    "type": "departamento",
-    "price": 3550000,
-    "currency": "Gs",
-    "priceFrom": false,
-    "location": {
-      "city": "Asunción",
-      "neighborhood": "Herrera",
-      "address": "Del Maestro y Concejal Vargas, Edificio Altos de Herrera, Piso 2, Unidad 202"
-    },
-    "specs": { "bedrooms": 1, "bathrooms": 1, "totalArea": 45, "coveredArea": 45, "garages": 1, "yearBuilt": 0 },
-    "description": "Departamento de 1 habitación en alquiler en el Edificio Altos de Herrera (Del Maestro y Concejal Vargas), una de las mejores zonas del Barrio Herrera. Piso 2, unidad 202, con cochera 9. 45 m², baño familiar social, living-comedor-cocina integrados. Amenities: piscina, solárium y terraza con parrilla.",
-    "features": [
-      "1 cochera incluida",
-      "Piscina, solárium y terraza con parrilla",
-      "Living-comedor-cocina integrados",
-      "Zona de alta demanda en Barrio Herrera"
-    ],
-    "images": ["/images/properties/depto-herrera-1.jpg", "/images/properties/depto-herrera-2.jpg", "/images/properties/depto-herrera-3.jpg"],
-    "coordinates": { "lat": -25.3003666, "lng": -57.5602869 },
-    "featured": false,
-    "status": "vendida",
-    "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Renta" }
   },
   {
     "id": "sr-depto-sanlorenzo",

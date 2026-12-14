@@ -241,6 +241,7 @@ export default async function PropertyDetailPage({ params }: PageProps) {
                     ? `Hola Sonia, vi que la propiedad "${property.title}" ya fue vendida. ¿Tenés algo similar disponible?`
                     : whatsappMessage
                 }
+                phone={isSold ? undefined : agent?.whatsapp}
                 className="mt-6 block bg-cream px-6 py-3 text-center text-sm tracking-wide text-navy transition-colors hover:bg-white"
               >
                 CONSULTAR POR WHATSAPP
@@ -268,6 +269,7 @@ export default async function PropertyDetailPage({ params }: PageProps) {
       <div className="fixed inset-x-0 bottom-0 z-30 border-t border-navy/10 bg-white p-3 lg:hidden">
         <WhatsAppInline
           message={whatsappMessage}
+          phone={agent?.whatsapp}
           className="block bg-navy px-6 py-3 text-center text-sm tracking-wide text-cream"
         >
           CONSULTAR POR WHATSAPP

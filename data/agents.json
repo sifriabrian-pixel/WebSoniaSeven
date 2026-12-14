@@ -1,8 +1,8 @@
 [
-  { "id": "romina-chaparro", "name": "Romina Chaparro", "photo": "/images/team/romina-chaparro.jpg" },
-  { "id": "dario-galeano", "name": "Dario Galeano", "photo": "/images/team/dario-galeano.jpg" },
-  { "id": "celica-velazquez", "name": "Celica Velázquez", "photo": "/images/team/celica-velazquez.jpg" },
-  { "id": "mauricio-pereira", "name": "Mauricio Pereira", "photo": "/images/team/mauricio-pereira.jpg" },
-  { "id": "marcos-paredes", "name": "Marcos Paredes", "photo": "/images/team/marcos-paredes.jpg" },
-  { "id": "viviana-pizurno", "name": "Viviana Pizurno", "photo": "/images/team/viviana-pizurno.jpg" }
+  { "id": "romina-chaparro", "name": "Romina Chaparro", "photo": "/images/team/romina-chaparro.jpg", "whatsapp": "595972688062" },
+  { "id": "dario-galeano", "name": "Dario Galeano", "photo": "/images/team/dario-galeano.jpg", "whatsapp": "595992283858" },
+  { "id": "celica-velazquez", "name": "Celica Velázquez", "photo": "/images/team/celica-velazquez.jpg", "whatsapp": "595991417565" },
+  { "id": "mauricio-pereira", "name": "Mauricio Pereira", "photo": "/images/team/mauricio-pereira.jpg", "whatsapp": "595961509359" },
+  { "id": "marcos-paredes", "name": "Marcos Paredes", "photo": "/images/team/marcos-paredes.jpg", "whatsapp": "595961308045" },
+  { "id": "viviana-pizurno", "name": "Viviana Pizurno", "photo": "/images/team/viviana-pizurno.jpg", "whatsapp": "595981196594" }
 ]

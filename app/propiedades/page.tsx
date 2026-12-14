@@ -118,7 +118,7 @@ export default async function PropertiesPage({ searchParams }: PageProps) {
               </Link>
             </div>
           ) : (
-            <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 xl:grid-cols-3">
+            <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-8">
               {properties.map((property) => (
                 <PropertyCard key={property.id} property={property} />
               ))}

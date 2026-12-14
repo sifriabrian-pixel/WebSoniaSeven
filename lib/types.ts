@@ -61,6 +61,7 @@ export interface Agent {
   name: string;
   /** `null` = todavía no se cargó la foto en Drive. */
   photo: string | null;
+  whatsapp: string;
 }
 
 export interface PropertyFilters {

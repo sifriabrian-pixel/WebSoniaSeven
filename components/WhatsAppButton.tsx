@@ -6,16 +6,18 @@ export function buildWhatsAppLink(message: string, phone: string = WHATSAPP_NUMB
 
 export function WhatsAppInline({
   message,
+  phone,
   children,
   className = "",
 }: {
   message: string;
+  phone?: string;
   children: React.ReactNode;
   className?: string;
 }) {
   return (
     <a
-      href={buildWhatsAppLink(message)}
+      href={buildWhatsAppLink(message, phone)}
       target="_blank"
       rel="noopener noreferrer"
       className={className}
@@ -26,7 +28,7 @@ export function WhatsAppInline({
 }
 
 export default function WhatsAppButton() {
-  const message = "Hola Sonia, me gustaría más información sobre sus propiedades.";
+  const message = "Hola equipo de Seven, me gustaría más información sobre sus propiedades.";
   return (
     <a
       href={buildWhatsAppLink(message)}
