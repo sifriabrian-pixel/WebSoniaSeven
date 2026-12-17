@@ -559,7 +559,7 @@
     "images": ["/images/properties/prime-campus-2-1.jpg", "/images/properties/prime-campus-2-2.jpg", "/images/properties/prime-campus-2-3.jpg"],
     "coordinates": { "lat": -25.2578, "lng": -57.5613 },
     "featured": false,
-    "status": "nueva",
+    "status": "vendida",
     "investment": { "rentalYieldPct": 11, "zoneAppreciationPct": null, "dealType": "Desarrollo en pozo" }
   },
   {
@@ -1181,7 +1181,7 @@
     "title": "Departamento en Edificio Tava Defensores",
     "operation": "alquiler",
     "type": "departamento",
-    "price": 3500000,
+    "price": 3300000,
     "currency": "Gs",
     "priceFrom": false,
     "location": {
@@ -3228,7 +3228,7 @@
     "images": ["/images/properties/prime-campus-ii-1.jpg", "/images/properties/prime-campus-ii-2.jpg", "/images/properties/prime-campus-ii-3.jpg"],
     "coordinates": { "lat": -25.2413125, "lng": -57.5388125 },
     "featured": false,
-    "status": "nueva",
+    "status": "vendida",
     "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Desarrollo en pozo" }
   },
   {
