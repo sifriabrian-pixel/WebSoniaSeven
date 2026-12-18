@@ -3287,5 +3287,43 @@
     "featured": false,
     "status": "nueva",
     "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Desarrollo en pozo" }
+  },
+  {
+    "id": "sr-herrera-alq-3d",
+    "slug": "alquiler-chalet-3-dormitorios-barrio-herrera",
+    "title": "Departamento tipo chalet de 3 dormitorios con cochera",
+    "operation": "alquiler",
+    "type": "departamento",
+    "price": 4600000,
+    "currency": "Gs",
+    "priceFrom": false,
+    "location": { "city": "Asunción", "neighborhood": "Herrera", "address": "Barrio Herrera, Asunción" },
+    "specs": { "bedrooms": 3, "bathrooms": 1, "totalArea": 70, "coveredArea": 70, "garages": 1, "yearBuilt": 0 },
+    "description": "Departamento tipo chalet de 3 dormitorios en alquiler, en el Barrio Herrera, Asunción. 70 m², 1 baño completo, con cochera. Living-comedor con cielorraso de madera, cocina independiente y dormitorios con buena iluminación natural.",
+    "features": ["Cochera incluida", "3 dormitorios", "Cocina independiente", "Living-comedor amplio"],
+    "images": ["/images/properties/herrera-chalet-3d-1.jpg", "/images/properties/herrera-chalet-3d-2.jpg", "/images/properties/herrera-chalet-3d-3.jpg", "/images/properties/herrera-chalet-3d-4.jpg", "/images/properties/herrera-chalet-3d-5.jpg"],
+    "coordinates": { "lat": -25.3003666, "lng": -57.5602869 },
+    "featured": false,
+    "status": "nueva",
+    "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Renta" }
+  },
+  {
+    "id": "sr-herrera-alq-2d",
+    "slug": "alquiler-chalet-2-dormitorios-planta-baja-barrio-herrera",
+    "title": "Departamento tipo chalet de 2 dormitorios en planta baja",
+    "operation": "alquiler",
+    "type": "departamento",
+    "price": 3800000,
+    "currency": "Gs",
+    "priceFrom": false,
+    "location": { "city": "Asunción", "neighborhood": "Herrera", "address": "Barrio Herrera, Asunción" },
+    "specs": { "bedrooms": 2, "bathrooms": 1, "totalArea": 70, "coveredArea": 70, "garages": 0, "yearBuilt": 0 },
+    "description": "Departamento tipo chalet de 2 dormitorios en planta baja, en alquiler, en el Barrio Herrera, Asunción. 70 m², 1 baño completo, sin estacionamiento, con dos accesos independientes. Cocina integrada al living-comedor y dormitorios con buena iluminación.",
+    "features": ["2 dormitorios en planta baja", "Dos accesos independientes", "Cocina integrada", "Sin cochera"],
+    "images": ["/images/properties/herrera-chalet-2d-1.jpg", "/images/properties/herrera-chalet-2d-2.jpg", "/images/properties/herrera-chalet-2d-3.jpg", "/images/properties/herrera-chalet-2d-4.jpg"],
+    "coordinates": { "lat": -25.3003666, "lng": -57.5602869 },
+    "featured": false,
+    "status": "nueva",
+    "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Renta" }
   }
 ]
