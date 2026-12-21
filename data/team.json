@@ -31,7 +31,8 @@
     "id": "dario-galeano",
     "name": "Dario Galeano",
     "photo": "/images/team/dario-galeano.jpg",
-    "whatsapp": "595992283858"
+    "whatsapp": "595992283858",
+    "bio": "Asesor inmobiliario y empresarial, especializado en desarrollo de negocios, inversiones y asesoramiento estratégico. Su trabajo se centra en identificar oportunidades, analizar proyectos y acompañar a personas, inversores y empresas en la toma de decisiones comerciales, financieras y patrimoniales."
   },
   {
     "id": "carolina-castineira",
@@ -51,7 +52,8 @@
     "id": "mauricio-pereira",
     "name": "Mauricio Pereira",
     "photo": "/images/team/mauricio-pereira.jpg",
-    "whatsapp": "595961509359"
+    "whatsapp": "595961509359",
+    "bio": "Asesor inmobiliario de Seven Real Estate, trabaja con departamentos en pozo, terrenos, casas y alquileres. Escucha, explica todo sin vueltas y acompaña desde la primera consulta hasta la firma, para encontrar la propiedad justa para cada cliente o inversión."
   },
   {
     "id": "gladys-garcia",
