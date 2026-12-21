@@ -87,7 +87,7 @@
     ],
     "coordinates": { "lat": -25.2977, "lng": -57.6355 },
     "featured": true,
-    "status": "disponible",
+    "status": "vendida",
     "investment": {
       "rentalYieldPct": null,
       "zoneAppreciationPct": null,
@@ -3290,6 +3290,7 @@
   },
   {
     "id": "sr-herrera-alq-3d",
+    "agentId": "romina-chaparro",
     "slug": "alquiler-chalet-3-dormitorios-barrio-herrera",
     "title": "Departamento tipo chalet de 3 dormitorios con cochera",
     "operation": "alquiler",
@@ -3309,6 +3310,7 @@
   },
   {
     "id": "sr-herrera-alq-2d",
+    "agentId": "romina-chaparro",
     "slug": "alquiler-chalet-2-dormitorios-planta-baja-barrio-herrera",
     "title": "Departamento tipo chalet de 2 dormitorios en planta baja",
     "operation": "alquiler",
@@ -3325,5 +3327,24 @@
     "featured": false,
     "status": "nueva",
     "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Renta" }
+  },
+  {
+    "id": "sr-duplex-luque-cuarto-barrio",
+    "slug": "duplex-luque-cuarto-barrio",
+    "title": "Dúplex en Luque, Cuarto Barrio",
+    "operation": "venta",
+    "type": "casa",
+    "price": 900000000,
+    "currency": "Gs",
+    "priceFrom": false,
+    "location": { "city": "Luque", "neighborhood": "Cuarto Barrio", "address": "Luque, Cuarto Barrio" },
+    "specs": { "bedrooms": 3, "bathrooms": 3, "totalArea": 151, "coveredArea": 151, "garages": 1, "yearBuilt": 0 },
+    "description": "Dúplex a estrenar en venta con financiación propia, en Luque, Cuarto Barrio. 151 m² de construcción sobre un terreno de 7x26 metros, zona tranquila y de gran crecimiento. 3 dormitorios, 3 baños, amplia área social, piscina y patio. Financiación propia hasta 10 años, sin depender de entidades bancarias.",
+    "features": ["Piscina", "Financiación propia hasta 10 años", "A estrenar", "Patio amplio", "3 baños"],
+    "images": ["/images/properties/duplex-luque-cuarto-1.jpg", "/images/properties/duplex-luque-cuarto-2.jpg", "/images/properties/duplex-luque-cuarto-3.jpg", "/images/properties/duplex-luque-cuarto-4.jpg", "/images/properties/duplex-luque-cuarto-5.jpg"],
+    "coordinates": { "lat": -25.2439589, "lng": -57.4713039 },
+    "featured": false,
+    "status": "nueva",
+    "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Reventa" }
   }
 ]
