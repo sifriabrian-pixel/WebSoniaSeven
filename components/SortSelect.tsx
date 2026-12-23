@@ -18,6 +18,7 @@ export default function SortSelect({ sort }: { sort: string }) {
       onChange={handleChange}
       className="border border-navy/20 bg-white px-3 py-2 text-sm"
     >
+      <option value="alpha">Alfabético (A-Z)</option>
       <option value="recent">Más recientes</option>
       <option value="price-asc">Precio: menor a mayor</option>
       <option value="price-desc">Precio: mayor a menor</option>

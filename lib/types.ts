@@ -73,4 +73,4 @@ export interface PropertyFilters {
   minBedrooms?: number;
 }
 
-export type SortOption = "price-asc" | "price-desc" | "recent";
+export type SortOption = "price-asc" | "price-desc" | "recent" | "alpha";

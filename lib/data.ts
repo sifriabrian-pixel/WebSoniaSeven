@@ -52,7 +52,7 @@ export async function getSimilarProperties(
 
 export async function getFilteredProperties(
   filters: PropertyFilters,
-  sort: SortOption = "recent"
+  sort: SortOption = "alpha"
 ): Promise<Property[]> {
   let result = properties.filter((p) => p.status !== "vendida");
 
@@ -93,15 +93,42 @@ export async function getFilteredProperties(
     result.sort((a, b) => (a.price ?? Infinity) - (b.price ?? Infinity));
   } else if (sort === "price-desc") {
     result.sort((a, b) => (b.price ?? -Infinity) - (a.price ?? -Infinity));
+  } else if (sort === "alpha") {
+    result.sort((a, b) => a.title.localeCompare(b.title, "es"));
   }
   // "recent" mantiene el orden del JSON (el más nuevo primero por convención)
 
   return result;
 }
 
-export async function getNeighborhoods(): Promise<string[]> {
+export interface CityNeighborhoods {
+  city: string;
+  neighborhoods: string[];
+}
+
+/** Barrios agrupados por ciudad, con Asunción primero y el resto alfabético. */
+export async function getNeighborhoodsByCity(): Promise<CityNeighborhoods[]> {
   const active = properties.filter((p) => p.status !== "vendida");
-  return Array.from(new Set(active.map((p) => p.location.neighborhood)));
+  const byCity = new Map<string, Set<string>>();
+
+  for (const p of active) {
+    const { city, neighborhood } = p.location;
+    if (!byCity.has(city)) byCity.set(city, new Set());
+    byCity.get(city)!.add(neighborhood);
+  }
+
+  const cities = Array.from(byCity.keys()).sort((a, b) => {
+    if (a === "Asunción") return -1;
+    if (b === "Asunción") return 1;
+    return a.localeCompare(b, "es");
+  });
+
+  return cities.map((city) => ({
+    city,
+    neighborhoods: Array.from(byCity.get(city)!).sort((a, b) =>
+      a.localeCompare(b, "es")
+    ),
+  }));
 }
 
 export interface Zone {
@@ -138,7 +165,9 @@ export async function getPropertiesByZoneSlug(
   slug: string
 ): Promise<Property[]> {
   const active = properties.filter((p) => p.status !== "vendida");
-  return active.filter((p) => slugify(p.location.neighborhood) === slug);
+  return active
+    .filter((p) => slugify(p.location.neighborhood) === slug)
+    .sort((a, b) => a.title.localeCompare(b.title, "es"));
 }
 
 export function formatPrice(

@@ -2,6 +2,7 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
+import type { CityNeighborhoods } from "@/lib/data";
 
 const TYPES = [
   { value: "casa", label: "Casa" },
@@ -16,9 +17,9 @@ const OPERATIONS = [
 ];
 
 export default function FilterSidebar({
-  neighborhoods,
+  neighborhoodsByCity,
 }: {
-  neighborhoods: string[];
+  neighborhoodsByCity: CityNeighborhoods[];
 }) {
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -42,7 +43,7 @@ export default function FilterSidebar({
     if (type) params.set("type", type);
     if (operation) params.set("operation", operation);
     if (neighborhood) params.set("neighborhood", neighborhood);
-    if (maxPrice) params.set("maxPrice", maxPrice);
+    if (maxPrice && Number(maxPrice) < 600000) params.set("maxPrice", maxPrice);
     if (minBedrooms) params.set("minBedrooms", minBedrooms);
     router.push(`/propiedades?${params.toString()}`);
   }
@@ -108,10 +109,14 @@ export default function FilterSidebar({
             className="w-full border border-navy/20 bg-cream px-3 py-2 text-sm"
           >
             <option value="">Todas</option>
-            {neighborhoods.map((n) => (
-              <option key={n} value={n}>
-                {n}
-              </option>
+            {neighborhoodsByCity.map(({ city, neighborhoods: barrios }) => (
+              <optgroup key={city} label={city}>
+                {barrios.map((n) => (
+                  <option key={n} value={n}>
+                    {n}
+                  </option>
+                ))}
+              </optgroup>
             ))}
           </select>
         </div>

@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { getFilteredProperties, getNeighborhoods, getZones } from "@/lib/data";
+import {
+  getFilteredProperties,
+  getNeighborhoodsByCity,
+  getZones,
+} from "@/lib/data";
 import PropertyCard from "@/components/PropertyCard";
 import FilterSidebar from "@/components/FilterSidebar";
 import SortSelect from "@/components/SortSelect";
@@ -49,10 +53,10 @@ interface PageProps {
 }
 
 export default async function PropertiesPage({ searchParams }: PageProps) {
-  const neighborhoods = await getNeighborhoods();
+  const neighborhoodsByCity = await getNeighborhoodsByCity();
   const zones = await getZones();
 
-  const sort = (searchParams.sort as SortOption) ?? "recent";
+  const sort = (searchParams.sort as SortOption) ?? "alpha";
 
   const properties = await getFilteredProperties(
     {
@@ -95,7 +99,7 @@ export default async function PropertiesPage({ searchParams }: PageProps) {
       )}
 
       <div className="mt-10 flex flex-col gap-8 md:flex-row">
-        <FilterSidebar neighborhoods={neighborhoods} />
+        <FilterSidebar neighborhoodsByCity={neighborhoodsByCity} />
 
         <div className="flex-1">
           <div className="mb-6 flex justify-end">
