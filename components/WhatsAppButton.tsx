@@ -1,6 +1,7 @@
 "use client";
 
 import { appendUtmSuffix } from "@/lib/utm";
+import { trackContact } from "@/lib/analytics";
 
 const WHATSAPP_NUMBER = "595987290003";
 
@@ -8,7 +9,8 @@ export function buildWhatsAppLink(message: string, phone: string = WHATSAPP_NUMB
   return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 }
 
-function openWhatsApp(message: string, phone: string) {
+export function openWhatsApp(message: string, phone: string = WHATSAPP_NUMBER) {
+  trackContact("whatsapp_button");
   window.open(buildWhatsAppLink(appendUtmSuffix(message), phone), "_blank", "noopener,noreferrer");
 }
 

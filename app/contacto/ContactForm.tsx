@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { buildWhatsAppLink } from "@/components/WhatsAppButton";
-import { appendUtmSuffix } from "@/lib/utm";
+import { openWhatsApp } from "@/components/WhatsAppButton";
+import { trackLead } from "@/lib/analytics";
 
 export default function ContactForm() {
   const [name, setName] = useState("");
@@ -15,7 +15,8 @@ export default function ContactForm() {
     const text = `Hola equipo de Seven, soy ${name || "un potencial cliente"}${
       phone ? ` (tel. ${phone})` : ""
     }. ${message || "Me gustaría más información."}`;
-    window.open(buildWhatsAppLink(appendUtmSuffix(text)), "_blank", "noopener,noreferrer");
+    trackLead("contact_form");
+    openWhatsApp(text);
   }
 
   return (

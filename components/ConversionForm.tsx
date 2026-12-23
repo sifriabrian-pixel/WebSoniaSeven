@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { WhatsAppInline } from "@/components/WhatsAppButton";
 import { getStoredUtmParams } from "@/lib/utm";
+import { trackLead } from "@/lib/analytics";
 
 const WEB3FORMS_ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
 
@@ -59,6 +60,7 @@ export default function ConversionForm({
       });
       const result = await response.json();
       if (result.success) {
+        trackLead("conversion_form");
         setSent(true);
       } else {
         setError(true);
