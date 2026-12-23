@@ -1625,7 +1625,7 @@
     "title": "Plaza by Civis",
     "operation": "venta",
     "type": "departamento",
-    "price": 82887,
+    "price": 81796,
     "currency": "USD",
     "priceFrom": true,
     "location": {
@@ -1633,7 +1633,7 @@
       "neighborhood": "Las Lomas",
       "address": "Las Lomas, cerca de Shopping del Sol y World Trade Center"
     },
-    "specs": { "bedrooms": 0, "bathrooms": 1, "totalArea": 31.6, "coveredArea": 31.6, "garages": 0, "yearBuilt": 0 },
+    "specs": { "bedrooms": 0, "bathrooms": 1, "totalArea": 32.95, "coveredArea": 32.95, "garages": 0, "yearBuilt": 0 },
     "description": "Desarrollo en pozo de uso mixto en Las Lomas, que integra torres residenciales y corporativas en un mismo complejo. Plaza by Civis ofrece monoambientes y unidades de 1 y 2 dormitorios, con amenities de categoría y un concepto de ciudad compacta: vivienda, trabajo y comercio a pocos pasos. Entrega estimada para diciembre de 2030.",
     "features": [
       "Complejo de uso mixto (residencial y corporativo)",
