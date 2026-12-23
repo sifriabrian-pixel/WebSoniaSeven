@@ -4,6 +4,7 @@ import Image from "next/image";
 import { motion, type Variants } from "framer-motion";
 import SectionDivider from "@/components/SectionDivider";
 import { buildWhatsAppLink } from "@/components/WhatsAppButton";
+import { appendUtmSuffix } from "@/lib/utm";
 import team from "@/data/team.json";
 
 const container: Variants = {
@@ -76,6 +77,17 @@ export default function Team() {
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={(e) => {
+                  e.preventDefault();
+                  const message = appendUtmSuffix(
+                    `Hola ${member.name.split(" ")[0]}, me gustaría más información sobre sus propiedades.`
+                  );
+                  window.open(
+                    buildWhatsAppLink(message, member.whatsapp),
+                    "_blank",
+                    "noopener,noreferrer"
+                  );
+                }}
                 className="mt-5 inline-block border border-navy px-5 py-2 text-xs tracking-wide text-navy transition-colors hover:bg-navy hover:text-cream"
               >
                 CONTACTAR POR WHATSAPP

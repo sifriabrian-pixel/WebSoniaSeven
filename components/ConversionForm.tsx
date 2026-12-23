@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { WhatsAppInline } from "@/components/WhatsAppButton";
+import { getStoredUtmParams } from "@/lib/utm";
 
 const WEB3FORMS_ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY;
 
@@ -37,6 +38,7 @@ export default function ConversionForm({
     const formData = new FormData(e.currentTarget);
 
     try {
+      const utm = getStoredUtmParams();
       const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: { Accept: "application/json" },
@@ -49,6 +51,10 @@ export default function ConversionForm({
           busqueda: intent,
           presupuesto: String(formData.get("budget") ?? ""),
           zona: String(formData.get("zona") ?? ""),
+          utm_source: utm.utm_source ?? "",
+          utm_medium: utm.utm_medium ?? "",
+          utm_campaign: utm.utm_campaign ?? "",
+          utm_content: utm.utm_content ?? "",
         }),
       });
       const result = await response.json();

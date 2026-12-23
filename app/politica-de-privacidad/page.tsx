@@ -45,7 +45,7 @@ const SECTIONS: { title: string; body: string[] }[] = [
     title: "4. Con quién los compartimos",
     body: [
       "Solo con proveedores que nos ayudan a operar el sitio, bajo el compromiso de tratar los datos con confidencialidad: el servicio que recibe los formularios (Web3Forms), el proveedor de alojamiento web (Vercel), y WhatsApp (Meta) cuando nos escribís por ese canal.",
-      "Si en el futuro usamos publicidad de Meta o Google, esas plataformas pueden recibir datos de uso del sitio según sus propias políticas.",
+      "Usamos Google Tag Manager, el Píxel de Meta (incluyendo su API de Conversiones) y Google Analytics para medir el uso del sitio y la efectividad de nuestras campañas publicitarias. Estas herramientas pueden registrar qué páginas visitás, si hiciste clic en un botón de WhatsApp o enviaste el formulario de contacto, y compartir esa información de forma agregada con Meta y Google según sus propias políticas de privacidad.",
     ],
   },
   {
@@ -63,7 +63,8 @@ const SECTIONS: { title: string; body: string[] }[] = [
   {
     title: "7. Cookies y analítica",
     body: [
-      "Este sitio utiliza herramientas de analítica para entender cuántas personas lo visitan y qué páginas les interesan. Podés bloquear o borrar las cookies desde la configuración de tu navegador sin que eso afecte el uso del sitio.",
+      "Este sitio utiliza cookies y tecnologías similares (Google Tag Manager, Google Analytics y el Píxel de Meta) para entender cuántas personas lo visitan, qué páginas les interesan y medir el resultado de nuestras campañas publicitarias en Meta y Google. También guardamos de forma temporal los parámetros de la campaña por la que llegaste (utm_source, utm_medium, utm_campaign, utm_content) para saber qué anuncio o canal generó tu consulta.",
+      "Podés bloquear o borrar las cookies desde la configuración de tu navegador sin que eso afecte el uso del sitio.",
     ],
   },
   {
@@ -95,7 +96,7 @@ export default function PrivacyPolicyPage() {
           </div>
         ))}
         <p className="text-xs text-text/50">
-          Última actualización: octubre de 2026.
+          Última actualización: diciembre de 2026.
         </p>
       </section>
     </main>

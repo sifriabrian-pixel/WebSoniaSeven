@@ -679,35 +679,6 @@
     "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Desarrollo en pozo" }
   },
   {
-    "id": "sr-edificio-sole",
-    "slug": "edificio-sole",
-    "title": "Edificio Solé",
-    "operation": "venta",
-    "type": "departamento",
-    "price": 59350,
-    "currency": "USD",
-    "priceFrom": true,
-    "location": {
-      "city": "Luque",
-      "neighborhood": "Luque",
-      "address": "Entre el CIT y Ñu Guazú"
-    },
-    "specs": { "bedrooms": 0, "bathrooms": 0, "totalArea": 0, "coveredArea": 0, "garages": 0, "yearBuilt": 0 },
-    "description": "Edificio en pozo en Luque, entre el CIT y Ñu Guazú, con entrega estimada diciembre 2026. Tipologías de 1 dormitorio desde 40,4 m² y de 2 dormitorios desde 58 m², todas con cochera incluida. Amenities: piscina con vista privilegiada, quincho abierto y climatizado, sala de reuniones.",
-    "features": [
-      "Cochera incluida en todas las unidades",
-      "Piscina con vista privilegiada",
-      "Quincho abierto y quincho climatizado",
-      "Entre el CIT y Ñu Guazú",
-      "Entrega estimada: diciembre 2026"
-    ],
-    "images": ["/images/properties/sole-1.jpg", "/images/properties/sole-2.jpg"],
-    "coordinates": { "lat": -25.2889, "lng": -57.5277 },
-    "featured": false,
-    "status": "nueva",
-    "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Desarrollo en pozo" }
-  },
-  {
     "id": "sr-terreno-capiata",
     "slug": "terreno-capiata",
     "title": "Terreno en Capiatá",

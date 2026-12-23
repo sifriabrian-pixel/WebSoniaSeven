@@ -228,7 +228,7 @@ export default function AboutPage() {
         </h2>
         <SectionDivider />
         <WhatsAppInline
-          message="Hola Sonia, quiero conocer más sobre tus servicios."
+          message="Hola equipo de Seven, quiero conocer más sobre sus servicios."
           className="mt-4 inline-block bg-navy px-8 py-3 text-sm tracking-wide text-cream transition-colors hover:bg-navy-dark"
         >
           CONTACTAR POR WHATSAPP

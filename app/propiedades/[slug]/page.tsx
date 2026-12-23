@@ -76,7 +76,7 @@ export default async function PropertyDetailPage({ params }: PageProps) {
     : undefined;
   const whatsappMessage = agent
     ? `Hola, me interesa la propiedad "${property.title}" (ref. ${property.id}) de ${agent.name}. ¿Podemos coordinar una visita?`
-    : `Hola Sonia, me interesa la propiedad "${property.title}" (ref. ${property.id}). ¿Podemos coordinar una visita?`;
+    : `Hola equipo de Seven, me interesa la propiedad "${property.title}" (ref. ${property.id}). ¿Podemos coordinar una visita?`;
 
   return (
     <main className="pb-24 pt-24">
@@ -238,7 +238,7 @@ export default async function PropertyDetailPage({ params }: PageProps) {
               <WhatsAppInline
                 message={
                   isSold
-                    ? `Hola Sonia, vi que la propiedad "${property.title}" ya fue vendida. ¿Tenés algo similar disponible?`
+                    ? `Hola equipo de Seven, vi que la propiedad "${property.title}" ya fue vendida. ¿Tenés algo similar disponible?`
                     : whatsappMessage
                 }
                 phone={isSold ? undefined : agent?.whatsapp}

@@ -1,7 +1,15 @@
+"use client";
+
+import { appendUtmSuffix } from "@/lib/utm";
+
 const WHATSAPP_NUMBER = "595987290003";
 
 export function buildWhatsAppLink(message: string, phone: string = WHATSAPP_NUMBER) {
   return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+}
+
+function openWhatsApp(message: string, phone: string) {
+  window.open(buildWhatsAppLink(appendUtmSuffix(message), phone), "_blank", "noopener,noreferrer");
 }
 
 export function WhatsAppInline({
@@ -21,6 +29,10 @@ export function WhatsAppInline({
       target="_blank"
       rel="noopener noreferrer"
       className={className}
+      onClick={(e) => {
+        e.preventDefault();
+        openWhatsApp(message, phone ?? WHATSAPP_NUMBER);
+      }}
     >
       {children}
     </a>
@@ -34,8 +46,12 @@ export default function WhatsAppButton() {
       href={buildWhatsAppLink(message)}
       target="_blank"
       rel="noopener noreferrer"
+      onClick={(e) => {
+        e.preventDefault();
+        openWhatsApp(message, WHATSAPP_NUMBER);
+      }}
       aria-label="Consultar por WhatsApp"
-      className="fixed bottom-6 right-6 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-navy text-cream shadow-lg transition-colors hover:bg-navy-dark"
+      className="fixed bottom-24 right-6 z-40 flex h-14 w-14 items-center justify-center rounded-full bg-navy text-cream shadow-lg transition-colors hover:bg-navy-dark lg:bottom-6"
     >
       <svg
         viewBox="0 0 24 24"
