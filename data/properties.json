@@ -1146,36 +1146,6 @@
     "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Reventa" }
   },
   {
-    "id": "sr-depto-sanlorenzo",
-    "agentId": "romina-chaparro",
-    "slug": "departamento-tava-defensores-san-lorenzo",
-    "title": "Departamento en Edificio Tava Defensores",
-    "operation": "alquiler",
-    "type": "departamento",
-    "price": 3300000,
-    "currency": "Gs",
-    "priceFrom": false,
-    "location": {
-      "city": "San Lorenzo",
-      "neighborhood": "San Lorenzo",
-      "address": "Av. Defensores del Chaco y Mario Meyer, Edificio Tava Defensores, Piso 1, Depto 111"
-    },
-    "specs": { "bedrooms": 2, "bathrooms": 1, "totalArea": 60, "coveredArea": 60, "garages": 1, "yearBuilt": 0 },
-    "description": "Departamento full amoblado y equipado en alquiler, en el Edificio Tava Defensores, San Lorenzo. Piso 1, departamento 111, de 60 m². 2 dormitorios luminosos, 1 baño completo, cocina-sala-comedor integrados y balcón amplio. Incluye mobiliario de diseño, electrodomésticos y menaje completos, aires acondicionados, lavarropas con espacio de lavandería propio y cochera techada N° 39. Precio con IVA y expensas incluidas.",
-    "features": [
-      "Totalmente amoblado y equipado",
-      "Cochera techada incluida",
-      "Aires acondicionados en todos los ambientes",
-      "Lavarropas y espacio de lavandería propio",
-      "IVA y expensas incluidas en el precio"
-    ],
-    "images": ["/images/properties/depto-sanlorenzo-1.jpg", "/images/properties/depto-sanlorenzo-2.jpg", "/images/properties/depto-sanlorenzo-3.jpg"],
-    "coordinates": { "lat": -25.3390847, "lng": -57.5017803 },
-    "featured": false,
-    "status": "nueva",
-    "investment": { "rentalYieldPct": null, "zoneAppreciationPct": null, "dealType": "Renta" }
-  },
-  {
     "id": "sr-depto-recoleta",
     "agentId": "romina-chaparro",
     "slug": "departamento-quinta-ruotti-recoleta",
