@@ -11,7 +11,7 @@ import UtmCapture from "@/components/UtmCapture";
 import PageViewTracker from "@/components/PageViewTracker";
 import JsonLd from "@/components/JsonLd";
 import { agentJsonLd, SITE_URL, SITE_NAME, SITE_TAGLINE } from "@/lib/seo";
-import { GTM_ID, GA4_ID, META_PIXEL_ID } from "@/lib/analytics";
+import { GTM_ID, GA4_ID, META_PIXEL_ID, META_PIXEL_ID_2 } from "@/lib/analytics";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -95,7 +95,8 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '${META_PIXEL_ID}');`}
+fbq('init', '${META_PIXEL_ID}');
+fbq('init', '${META_PIXEL_ID_2}');`}
         </Script>
 
         <JsonLd data={agentJsonLd()} />

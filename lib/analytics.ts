@@ -1,6 +1,7 @@
 export const GTM_ID = "GTM-W7RMX7QG";
 export const GA4_ID = "G-M2WJXQYTDH";
 export const META_PIXEL_ID = "1718155859984079";
+export const META_PIXEL_ID_2 = "1870978080886784";
 
 declare global {
   interface Window {
