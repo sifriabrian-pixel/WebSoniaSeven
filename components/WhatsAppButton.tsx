@@ -9,8 +9,15 @@ export function buildWhatsAppLink(message: string, phone: string = WHATSAPP_NUMB
   return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
 }
 
-export function openWhatsApp(message: string, phone: string = WHATSAPP_NUMBER) {
-  trackContact("whatsapp_button");
+export function openWhatsApp(
+  message: string,
+  phone: string = WHATSAPP_NUMBER,
+  property?: { id: string; title: string; value?: number | null; currency?: string }
+) {
+  trackContact(
+    "whatsapp_button",
+    property ? { ...property, value: property.value ?? undefined } : undefined
+  );
   window.open(buildWhatsAppLink(appendUtmSuffix(message), phone), "_blank", "noopener,noreferrer");
 }
 
@@ -19,11 +26,13 @@ export function WhatsAppInline({
   phone,
   children,
   className = "",
+  property,
 }: {
   message: string;
   phone?: string;
   children: React.ReactNode;
   className?: string;
+  property?: { id: string; title: string; value?: number | null; currency?: string };
 }) {
   return (
     <a
@@ -33,7 +42,7 @@ export function WhatsAppInline({
       className={className}
       onClick={(e) => {
         e.preventDefault();
-        openWhatsApp(message, phone ?? WHATSAPP_NUMBER);
+        openWhatsApp(message, phone ?? WHATSAPP_NUMBER, property);
       }}
     >
       {children}

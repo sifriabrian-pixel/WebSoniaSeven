@@ -36,10 +36,25 @@ export function trackViewContent(params: {
   });
 }
 
-export function trackContact(source: string) {
+export function trackContact(
+  source: string,
+  property?: { id: string; title: string; value?: number; currency?: string }
+) {
   if (typeof window === "undefined") return;
   window.gtag?.("event", "contact", { method: source });
-  window.fbq?.("track", "Contact");
+  window.fbq?.(
+    "track",
+    "Contact",
+    property
+      ? {
+          content_ids: [property.id],
+          content_name: property.title,
+          content_type: "product",
+          value: property.value,
+          currency: property.currency,
+        }
+      : undefined
+  );
 }
 
 export function trackLead(source: string) {
