@@ -41,7 +41,16 @@ export function trackContact(
   property?: { id: string; title: string; value?: number; currency?: string }
 ) {
   if (typeof window === "undefined") return;
-  window.gtag?.("event", "contact", { method: source });
+  window.gtag?.("event", "contact", {
+    method: source,
+    ...(property
+      ? {
+          items: [{ item_id: property.id, item_name: property.title }],
+          value: property.value,
+          currency: property.currency,
+        }
+      : {}),
+  });
   window.fbq?.(
     "track",
     "Contact",
