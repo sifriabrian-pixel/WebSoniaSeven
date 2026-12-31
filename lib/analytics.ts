@@ -45,7 +45,8 @@ export function trackContact(
     method: source,
     ...(property
       ? {
-          items: [{ item_id: property.id, item_name: property.title }],
+          property_id: property.id,
+          property_name: property.title,
           value: property.value,
           currency: property.currency,
         }
